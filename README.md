@@ -9,7 +9,7 @@
 
 I build and maintain software with a focus on backend development, system integration, automation and reliable data processing. My professional development is centered on maintainability, practical engineering decisions and continuous learning.
 
-`╌ ╌ ╌ ╌ ╌ ╌ ╌ ╌ ╌ ╌ ╌ ╌ ╌ ╌ ╌ ╌`
+┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄
 
 Desenvolvo e mantenho softwares com foco em desenvolvimento back-end, integração de sistemas, automação e processamento confiável de dados. Meu desenvolvimento profissional é pautado pela facilidade de manutenção, por decisões práticas de engenharia e pelo aprendizado contínuo.
 
@@ -29,7 +29,7 @@ Desenvolvo e mantenho softwares com foco em desenvolvimento back-end, integraç�
 - Automated testing, clean code and observability
 - Automation and relational data modeling
 
-`╌ ╌ ╌ ╌ ╌ ╌ ╌ ╌ ╌ ╌ ╌ ╌ ╌ ╌ ╌ ╌`
+┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄
 
 - Arquitetura back-end e integração de sistemas
 - Manutenção e modernização de sistemas legados
@@ -38,15 +38,25 @@ Desenvolvo e mantenho softwares com foco em desenvolvimento back-end, integraç�
 
 ## Public learning projects — Projetos públicos de aprendizado
 
-- [Task Manager](https://github.com/RenePessoto/Task-Manager-Study) — Python command-line task manager with Typer and Rich.
-- [Virtual-Assis](https://github.com/RenePessoto/Virtual-Assis) — experimental Python voice assistant.
+### [Task Manager](https://github.com/RenePessoto/Task-Manager-Study)
+
+Python command-line task manager with Typer and Rich.
+
+┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄
+
+Gerenciador de tarefas em linha de comando desenvolvido em Python com Typer e Rich.
+
+### [Virtual-Assis](https://github.com/RenePessoto/Virtual-Assis)
+
+Experimental Python voice assistant.
+
+┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄
+
+Assistente de voz experimental desenvolvido em Python.
 
 These repositories document practical learning and experimentation.
 
-`╌ ╌ ╌ ╌ ╌ ╌ ╌ ╌ ╌ ╌ ╌ ╌ ╌ ╌ ╌ ╌`
-
-- [Task Manager](https://github.com/RenePessoto/Task-Manager-Study) — gerenciador de tarefas em linha de comando desenvolvido em Python com Typer e Rich.
-- [Virtual-Assis](https://github.com/RenePessoto/Virtual-Assis) — assistente de voz experimental desenvolvido em Python.
+┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄
 
 Esses repositórios documentam meu aprendizado prático e minhas experimentações.
 
