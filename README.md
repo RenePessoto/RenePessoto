@@ -1,25 +1,32 @@
-# 💫 About Me:
-1 - 👋 Hi, I’m @RenePessoto<br>2 - 👀 I’m interested in Python and exploring its vast applications, from simple automation to complex solutions.<br>3 - 📫 You can find me by my e-mail or social-media links<br> 
+# René Pessoto
 
+**Software Developer | Backend Development**
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/RenePessoto) [![Stack Overflow](https://img.shields.io/badge/-Stackoverflow-FE7A16?logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/20005702/rene-pessoto) [![Twitter](https://img.shields.io/badge/Twitter-%231DA1F2.svg?logo=Twitter&logoColor=white)](https://twitter.com/renepessoto) 
+I build and maintain software with a focus on backend development, system integration, automation and reliable data processing. My professional development is centered on maintainability, practical engineering decisions and continuous learning.
 
-# 💻 Tech Stack:
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=plastic&logo=html5&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=plastic&logo=python&logoColor=ffdd54) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=plastic&logo=amazon-aws&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=plastic&logo=django&logoColor=white) ![DjangoREST](https://img.shields.io/badge/DJANGO-REST-ff1709?style=plastic&logo=django&logoColor=white&color=ff1709&labelColor=gray)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=RenePessoto&theme=highcontrast&hide_border=true&include_all_commits=true&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=RenePessoto&theme=highcontrast&hide_border=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=RenePessoto&theme=highcontrast&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
+## Technical toolkit
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=RenePessoto&theme=radical&no-frame=false&no-bg=false&margin-w=4)
+| Area | Technologies |
+| --- | --- |
+| Backend | C#, .NET, ASP.NET Core, Python, FastAPI |
+| Data | SQL Server, PostgreSQL, SQLAlchemy |
+| Tooling | Git, Docker, Poetry, HTTPX |
+| Web | REST APIs, React, TypeScript |
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+## Engineering interests
 
----
-[![](https://visitcount.itsvg.in/api?id=RenePessoto&label=Profile%20Views&icon=0&pretty=true)](https://visitcount.itsvg.in)
+- Backend architecture and system integration
+- Legacy system maintenance and modernization
+- Automated testing, clean code and observability
+- Automation and relational data modeling
 
-<!-- Proudly created with GPRM (https://gprm.itsvg.in) -->
+## Public learning projects
 
+- [Task Manager](https://github.com/RenePessoto/Task-Manager-Study) — Python command-line task manager with Typer and Rich.
+- [Virtual-Assis](https://github.com/RenePessoto/Virtual-Assis) — experimental Python voice assistant.
+
+These repositories document practical learning and experimentation.
+
+## Contact
+
+[LinkedIn](https://linkedin.com/in/RenePessoto) · [Stack Overflow](https://stackoverflow.com/users/20005702/rene-pessoto)
