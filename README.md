@@ -1,4 +1,4 @@
-# René Pessoto
+# Rene Pessoto
 
 **Software Developer | Backend Development**
 
